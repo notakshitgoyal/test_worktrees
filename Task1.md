@@ -1,0 +1,1 @@
+add line wise comments for initialize_db() 
